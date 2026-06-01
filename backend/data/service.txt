@@ -1,0 +1,63 @@
+
+Locations & Branches:
+- Chennai Branch: 123 Main St, KNK Main St, Chennai City, Tamil Nadu 600005
+- Bangalore Branch: 456 Ave
+- Hyderabad Branch: 789 Rd
+- Phone Number: 912-946-9789
+
+Premium Tier Services:
+- Express Exterior Wash: Paint-safe pH-neutral shampoos, reverse-osmosis filtration.
+- Interior Restoration: Anti-bacterial steam cleaning extraction processes, dashboard conditioning.
+- Paint Correction & Polish: Multi-stage clear coat oxidation leveling using dual-action orbital machine buffers.
+- Ceramic Shield Protection: Liquid quartz application techniques for structural nanoscale crystal shielding.
+
+
+Service: Basic Wash
+Price: 650 rupees
+Description: Quick exterior rinse using pH-neutral shampoo and reverse osmosis water.
+Duration: 20 minutes
+
+Service: Exterior Polish
+Price: 1450 rupees  
+Description: Deep gloss exterior polish using micro-abrasive compounds and orbital buffers.
+Duration: 45 minutes
+
+Service: Interior Vacuum
+Price: 350 rupees
+Description: Full interior vacuum extraction including seats, floor mats, and air vents.
+Duration: 30 minutes
+
+Service: Full Detailing
+Price: 2100 rupees
+Description: Complete exterior and interior treatment — wash, polish, and deep clean.
+Duration: 2 hours
+
+Service: Ceramic Coating
+Price: 3500 rupees
+Description: Nano silica ceramic shield protecting against UV, bird droppings, and acid rain.
+Duration: 3-4 hours
+
+Service: Engine Bay Cleaning
+Price: 500 rupees
+Description: Multi-stage engine bay degreasing and pressure rinse.
+Duration: 45 minutes
+
+Service: Windshield Treatment
+Price: 580 rupees
+Description: Hydrophobic glass coating for improved visibility in rain.
+Duration: 30 minutes
+
+Service: Wheel Rim Restoration
+Price: 1400 rupees
+Description: Complete alloy wheel rim cleaning, polish, and protective coating.
+Duration: 1 hour
+
+Service: Odor Eliminator
+Price: 1200 rupees
+Description: Anti-bacterial steam cleaning and aromatic sanitization of full cabin.
+Duration: 45 minutes
+
+Service: Leather Conditioning
+Price: 1150 rupees
+Description: Non-greasy premium leather treatment for seats and dashboard trim.
+Duration: 1 hour

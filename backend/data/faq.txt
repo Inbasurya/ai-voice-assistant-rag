@@ -1,0 +1,23 @@
+Question: Where are your branches located?
+Answer: We have three branches — Chennai at KNK Main Street, Bangalore at 456 Avenue, and Hyderabad at 789 Road.
+
+Question: What is your phone number?
+Answer: You can reach us at 912-946-9789.
+
+Question: What is your email?
+Answer: Our email is info@reactcarwash.com.
+
+Question: Do you offer mobile detailing?
+Answer: Yes, we offer mobile detailing van units at your home garage or driveway.
+
+Question: How long does ceramic coating last?
+Answer: Our ceramic coating typically lasts 2 to 3 years with proper maintenance.
+
+Question: Is your wash safe for all car paint types?
+Answer: Yes, we follow international ISO surface safety standards and use paint-safe methods.
+
+Question: Do you clean SUVs and large vehicles?
+Answer: Yes, we service all vehicle types including hatchbacks, sedans, and SUVs.
+
+Question: When were you founded?
+Answer: REACT Car Wash was founded in 2011 with a focus on quality and premium detailing.
